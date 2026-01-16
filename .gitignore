@@ -1,0 +1,47 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Build results
+bin/
+obj/
+*.dll
+*.exe
+*.pdb
+
+# Visual Studio
+.vs/
+.vscode/
+*.sln.user
+*.csproj.user
+
+# Rider
+.idea/
+.rider/
+*.sln.iml
+
+# Jupyter
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE
+*.swp
+*.swo
+*~
+.env
+.env.local
+
+# Docker
+.dockerignore
+
+# Node modules (if applicable)
+node_modules/
+package-lock.json
+yarn.lock
+
+# Temporary files
+*.tmp
+*.log
